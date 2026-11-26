@@ -26,6 +26,7 @@ function _check_coefficients(coeffs::AbstractArray, ws::ShearletWorkspace)
 end
 
 AbstractMultiscaleTransforms.supports_streaming(::ShearletSystem) = true
+AbstractMultiscaleTransforms.preserves_real(::ShearletSystem) = true
 
 """
     subband(system::ShearletSystem, c, i) -> AbstractArray

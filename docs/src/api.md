@@ -11,7 +11,6 @@ CurrentModule = Shearlets
 
 ```@docs
 Shearlets
-MultiscaleFilterBanks.MultiscaleFilterBanks
 ```
 
 ## Shearlet systems
@@ -30,7 +29,7 @@ shearlet_spectra
 ## Transforms
 
 The verbs of
-[AbstractMultiscaleTransforms](https://github.com/hakkelt/AbstractMultiscaleTransforms.jl),
+[AbstractMultiscaleTransforms](@extref AbstractMultiscaleTransforms :std:doc:`index`),
 for shearlet systems.  Every form also takes a workspace in place of the
 system: `analyze(ws, x)`, `analyze!(c, ws, x)`, `synthesize(ws, c)`,
 `synthesize!(x, ws, c)`, `analyze(f, ws, x)` and `synthesize!(f, x, ws)`.
@@ -56,21 +55,16 @@ similar_coefficients(::ShearletSystem, ::AbstractArray)
 
 ## From AbstractMultiscaleTransforms
 
-The generic types and functions of the transform interface, and its
-conformance tests; Shearlets re-exports the exported names.
+The generic types and functions of the transform interface that Shearlets
+re-exports.
 
 ```@docs
-AbstractMultiscaleTransforms.AbstractMultiscaleTransforms
 AbstractMultiscaleTransforms.AbstractMultiscaleTransform
 AbstractMultiscaleTransforms.AbstractTransformWorkspace
 AbstractMultiscaleTransforms.transform
 AbstractMultiscaleTransforms.nsubbands
 AbstractMultiscaleTransforms.SubbandVector
 AbstractMultiscaleTransforms.SubbandLayout
-AbstractMultiscaleTransforms.DefaultWorkspace
-AbstractMultiscaleTransforms.check_workspace
-AbstractMultiscaleTransforms.Testing
-AbstractMultiscaleTransforms.Testing.test_transform
 ```
 
 ## Re-exported from MultiscaleFilterBanks
@@ -78,13 +72,4 @@ AbstractMultiscaleTransforms.Testing.test_transform
 ```@docs
 FilterPair
 CDF97
-```
-
-## Other MultiscaleFilterBanks utilities
-
-Not re-exported by Shearlets; qualify them with `MultiscaleFilterBanks.`.
-
-```@docs
-MultiscaleFilterBanks.upsample_filter
-MultiscaleFilterBanks.ReadOnlyTaps
 ```

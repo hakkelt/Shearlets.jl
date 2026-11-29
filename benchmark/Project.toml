@@ -6,8 +6,6 @@ Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 Shearlets = "b326e8a5-2ab3-4089-8926-a9e1d7c4b91b"
 
 [sources]
-MultiscaleFilterBanks = {path = "../../MultiscaleFilterBanks"}
-AbstractMultiscaleTransforms = {path = "../../AbstractMultiscaleTransforms"}
 Shearlets = {path = ".."}
 
 [compat]

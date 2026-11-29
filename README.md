@@ -34,26 +34,16 @@ x ≈ synthesize(sys, c)                        # true
 
 ## Installation
 
-Shearlets.jl and its dependencies MultiscaleFilterBanks.jl and
-AbstractMultiscaleTransforms.jl are not registered yet. Clone the three repositories
-side by side and develop them into your environment:
-
-```bash
-git clone https://github.com/hakkelt/AbstractMultiscaleTransforms.jl AbstractMultiscaleTransforms
-git clone https://github.com/hakkelt/MultiscaleFilterBanks.jl MultiscaleFilterBanks
-git clone https://github.com/hakkelt/Shearlets.jl Shearlets
-```
+Shearlets.jl is registered in the General registry:
 
 ```julia
 using Pkg
-Pkg.develop([PackageSpec(path = "AbstractMultiscaleTransforms"),
-             PackageSpec(path = "MultiscaleFilterBanks"),
-             PackageSpec(path = "Shearlets")])
+Pkg.add("Shearlets")
 ```
 
 ## Documentation
 
-The [manual](https://hakkelt.github.io/Shearlets.jl/dev/) has how-to guides
+The [manual](https://hakkelt.github.io/Shearlets.jl/stable/) has how-to guides
 (workspaces, threads, GPUs, streaming, choosing parameters, worked examples),
 an explanation of the three systems with figures and references, and the API
 reference.

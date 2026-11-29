@@ -13,21 +13,11 @@ three systems: [`BandlimitedShearlets`](@ref) (2-D and 3-D),
 
 ## Installation
 
-Shearlets.jl and its dependencies MultiscaleFilterBanks.jl and
-AbstractMultiscaleTransforms.jl are not registered yet. Clone the three repositories
-side by side and develop them into your environment:
-
-```bash
-git clone https://github.com/hakkelt/AbstractMultiscaleTransforms.jl AbstractMultiscaleTransforms
-git clone https://github.com/hakkelt/MultiscaleFilterBanks.jl MultiscaleFilterBanks
-git clone https://github.com/hakkelt/Shearlets.jl Shearlets
-```
+Shearlets.jl is registered in the General registry:
 
 ```julia
 using Pkg
-Pkg.develop([PackageSpec(path = "AbstractMultiscaleTransforms"),
-             PackageSpec(path = "MultiscaleFilterBanks"),
-             PackageSpec(path = "Shearlets")])
+Pkg.add("Shearlets")
 ```
 
 ## Example
@@ -66,9 +56,9 @@ true
 [Contourlets.jl](https://github.com/hakkelt/Contourlets.jl) (2-D contourlets)
 and [Surfacelets.jl](https://github.com/hakkelt/Surfacelets.jl) (3-D surfacelets)
 are directional transforms of the same family. All three are built on
-[MultiscaleFilterBanks.jl](https://github.com/hakkelt/MultiscaleFilterBanks.jl),
+[MultiscaleFilterBanks.jl](@extref MultiscaleFilterBanks :std:doc:`index`),
 whose `FilterPair` and `CDF97` Shearlets re-exports, and implement the
 interface of
-[AbstractMultiscaleTransforms.jl](https://github.com/hakkelt/AbstractMultiscaleTransforms.jl)
+[AbstractMultiscaleTransforms.jl](@extref AbstractMultiscaleTransforms :std:doc:`index`)
 (`analyze`, `synthesize`, `make_workspace`, `subband_layout`, ...), whose
 names Shearlets re-exports too.

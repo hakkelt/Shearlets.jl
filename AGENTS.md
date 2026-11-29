@@ -35,10 +35,6 @@ julia --project=test test/runtests.jl          # all tests
 julia --project=docs docs/make.jl              # build the documentation
 ```
 
-**First checkout**: `MultiscaleFilterBanks.jl` and `AbstractMultiscaleTransforms.jl` are
-unregistered and expected as sibling directories, wired in through `[sources]`. On Julia 1.10, which does not
-read `[sources]`, run `julia --project=. dev/bootstrap.jl` once instead.
-
 ## Commit Rules
 
 - **Commit Message Formatting**: Conventional Commits, `type(scope): subject`,
